@@ -1,4 +1,4 @@
-# iloader for Android (unofficial)
+# iloader for Android (unofficial) tested on date 29 Dec 2026 
 
 **Sideload IPAs to an iPad straight from an Android phone. No PC, no usbmuxd to set up.**
 
@@ -44,15 +44,9 @@ Other devices may work, but are untested.
 
 ## Your account
 
-- This is an unofficial build. Use it at your own risk, preferably with a spare Apple ID.
+- This is an unofficial build. Use it at your own risk.
 - A third-party anisette server is used during sign-in.
 - Apple can change sign-in at any time and break this app.
-
-## Fixed in this version
-
-- Double slash in the anisette server address
-- Apple's December 2026 sign-in change
-- Freeze after entering the 2FA code
 
 ## Credits
 
